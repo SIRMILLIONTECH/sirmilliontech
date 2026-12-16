@@ -1,2 +1,2 @@
-# sirmilliontechnologies
-Official SIRMILLION TECHNOLOGIES developer portfolio.
+# sirmilliontech
+Official SIRMILLION TECH developer portfolio.
